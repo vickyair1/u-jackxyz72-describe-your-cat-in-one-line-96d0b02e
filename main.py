@@ -8,9 +8,9 @@ pairwise judge heat.
 import os
 
 LINE = (
-    "Ucil, one fang over his lip, faces me through toilet trips like an "
-    "interviewer, sprints 3 screaming laps post-litter-box, and rides the "
-    "robot vacuum like a chariot; it runs twice a day, once for him."
+    "At 5:41 my three-legged tabby Laras, one ear folded shut, drags my "
+    "left sandal to the gate and sits on it facing the street; two years "
+    "on, the bread seller rings twice, once for me, once for her."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

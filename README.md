@@ -10,9 +10,9 @@ Entry for the make.fun bounty [Describe Your Cat in One Line](https://make.fun/b
 
 `main.py` writes the entry line to `/output/entry.txt`:
 
-> Ucil, one fang over his lip, faces me through toilet trips like an interviewer, sprints 3 screaming laps post-litter-box, and rides the robot vacuum like a chariot; it runs twice a day, once for him.
+> At 5:41 my three-legged tabby Laras, one ear folded shut, drags my left sandal to the gate and sits on it facing the street; two years on, the bread seller rings twice, once for me, once for her.
 
-The line is built from exact, lived details rather than stock cat clichés: a fang stuck over the lip, a cat who sits facing his owner through every toilet trip, three screaming victory laps after litter-box visits, a robot vacuum ridden like a chariot — and a household that now runs that vacuum twice a day, once for the cat.
+One ritual carries the whole cat: a three-legged tabby with one ear folded shut, a left sandal dragged to the gate at 5:41 every morning, a cat sitting facing the street like she is waiting for someone — and a bread seller who, two years on, rings his bell twice at our gate, once for the owner and once for her.
 
 ## Run
 
